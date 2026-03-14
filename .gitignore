@@ -1,0 +1,4 @@
+.vscode/
+*.swp
+*.tmp
+.DS_Store
